@@ -22,7 +22,7 @@ npx playwright install chromium
 For curriculum tests:
 
 ```bash
-pnpm -F=curriculum install-puppeteer
+pnpm -F=curriculum install-puppeteer eman
 ```
 
 ## More information
